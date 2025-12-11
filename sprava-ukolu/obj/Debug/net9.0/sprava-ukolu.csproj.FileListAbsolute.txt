@@ -1,0 +1,14 @@
+/Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/bin/Debug/net9.0/sprava-ukolu
+/Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/bin/Debug/net9.0/sprava-ukolu.deps.json
+/Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/bin/Debug/net9.0/sprava-ukolu.runtimeconfig.json
+/Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/bin/Debug/net9.0/sprava-ukolu.dll
+/Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/bin/Debug/net9.0/sprava-ukolu.pdb
+/Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/obj/Debug/net9.0/sprava-ukolu.GeneratedMSBuildEditorConfig.editorconfig
+/Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/obj/Debug/net9.0/sprava-ukolu.AssemblyInfoInputs.cache
+/Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/obj/Debug/net9.0/sprava-ukolu.AssemblyInfo.cs
+/Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/obj/Debug/net9.0/sprava-ukolu.csproj.CoreCompileInputs.cache
+/Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/obj/Debug/net9.0/sprava-ukolu.dll
+/Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/obj/Debug/net9.0/refint/sprava-ukolu.dll
+/Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/obj/Debug/net9.0/sprava-ukolu.pdb
+/Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/obj/Debug/net9.0/sprava-ukolu.genruntimeconfig.cache
+/Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/obj/Debug/net9.0/ref/sprava-ukolu.dll

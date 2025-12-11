@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "sprava-ukolu/1.0.0": {
+        "runtime": {
+          "sprava-ukolu.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "sprava-ukolu/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
