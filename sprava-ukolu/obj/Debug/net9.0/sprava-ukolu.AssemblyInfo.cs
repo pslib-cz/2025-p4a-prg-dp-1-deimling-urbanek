@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("sprava-ukolu")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+68427b04782dbf72d47df5cf077b2f8879125fdd")]
 [assembly: System.Reflection.AssemblyProductAttribute("sprava-ukolu")]
 [assembly: System.Reflection.AssemblyTitleAttribute("sprava-ukolu")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

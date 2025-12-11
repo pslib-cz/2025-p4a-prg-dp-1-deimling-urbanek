@@ -12,3 +12,4 @@
 /Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/obj/Debug/net9.0/sprava-ukolu.pdb
 /Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/obj/Debug/net9.0/sprava-ukolu.genruntimeconfig.cache
 /Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/obj/Debug/net9.0/ref/sprava-ukolu.dll
+/Users/prodsadz/Documents/GitHub/2025-p4a-prg-dp-1-deimling-urbanek/sprava-ukolu/obj/Debug/net9.0/sprava-ukolu.sourcelink.json
